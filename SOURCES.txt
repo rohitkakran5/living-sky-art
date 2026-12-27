@@ -1,0 +1,28 @@
+LIVING SKY  /  LOCAL LANDSCAPES     v1
+
+Data acknowledgement for the app
+
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium
+D. Zanaga et al. (2022), ESA WorldCover 10 m 2021 v200.
+https://doi.org/10.5281/zenodo.7254221
+https://esa-worldcover.org/en/data-access
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+The WorldCover overview samples were aggregated, combined with elevation and coastline data, and reclassified for illustrated landscapes. This is a modified derivative. The original providers do not endorse this selection method.
+
+GLOBE Task Team and others (1999). Global Land One-kilometer Base Elevation (GLOBE), Version 1.0. NOAA National Geophysical Data Center, Boulder, Colorado. Elevation tiles G and H.
+https://www.ngdc.noaa.gov/mgg/topo/gltiles.html
+
+Made with Natural Earth. Coastline at 1:10 million scale. Public domain.
+https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-coastline/
+https://www.naturalearthdata.com/about/terms-of-use/
+
+Method
+
+The grid uses 0.02 degree cells between 6 and 39 degrees north and 66 and 99 degrees east. This rectangular sampling extent is independent of national borders. The 1,089 files include empty ocean cells. Missing or unsupported cells resolve to the built-in renderer.
+
+For the available WorldCover 2021 v200 tiles, each output cell aggregates 15 by 15 samples from a 2,250 by 2,250 overview of a three-degree tile. Samples estimate proportions of trees, cropland, buildings, bare surfaces, snow, water and land. GLOBE provides height and local relief using a nine-sample-wide window. Coastline intersections and adjacent cells identify possible seashores. Heuristics combine these factors. Cells with more than 18 percent built cover on relatively level ground generally show a town. Dense tree cover over 42 percent that exceeds cropland can show woodland. Coastal and high-altitude rules can override earlier classifications. These thresholds select artwork and carry no implication about official land use.
+
+Artwork
+
+The 18 new images are AI-generated aerial-style illustrations. Each pair uses a shared transparent skyline. They do not encode local building footprints or surveyed bearings. No imagery from the scientific datasets is used as the visible artwork. The standalone preview reuses four existing Living Sky sky backgrounds. Its example readings and simulated celestial positions are for visual review.
